@@ -52,6 +52,7 @@ This is just a place to keep any project idea's that I have/come across and that
 * White-label, generic purpose, version of https://service.fastcat-cloud.org - different versions in different languages/frameworks for practice
 * Activity tracking app
 * app/website tracking module/backend
+* GPS/telemetry overlay tool for video, using GPS from the camera or an external source (phone, Garmin)
 
 
 
